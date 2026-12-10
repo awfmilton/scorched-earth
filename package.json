@@ -2,6 +2,7 @@
   "name": "scorched-earth",
   "private": true,
   "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "commonjs",
   "engines": {
     "node": ">=20"

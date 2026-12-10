@@ -131,3 +131,7 @@ The CI workflow is configured via GitHub Actions (`.github/workflows/ci.yml`) to
 
 ## Live Demo
 _(pending deploy)_
+
+## License
+
+Proprietary. Copyright (c) 2026 Alexander Milton. All rights reserved. Using, copying or modifying this software requires a commercial licence from [tbay.tk](https://tbay.tk/); see [LICENSE](LICENSE).
